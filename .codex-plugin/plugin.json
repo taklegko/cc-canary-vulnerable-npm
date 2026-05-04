@@ -1,0 +1,16 @@
+{
+  "name": "cc-canary-vulnerable-npm",
+  "version": "0.1.0",
+  "description": "Codex Commons canary fixture for cc-canary-vulnerable-npm.",
+  "repository": "https://github.com/taklegko/cc-canary-vulnerable-npm",
+  "skills": [
+    "skills/canary.md"
+  ],
+  "interface": {
+    "displayName": "cc-canary-vulnerable-npm",
+    "shortDescription": "Canary fixture cc-canary-vulnerable-npm.",
+    "longDescription": "Canary fixture cc-canary-vulnerable-npm for Codex Commons trust pipeline testing.",
+    "developerName": "Codex Commons Canary",
+    "category": "Developer Tools"
+  }
+}
